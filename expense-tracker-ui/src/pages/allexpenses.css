@@ -1,0 +1,175 @@
+/* ================= ALL EXPENSES PAGE ================= */
+
+.fade {
+  animation: fadeIn 0.25s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= SEARCH ================= */
+
+.searchBox {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  width: 100%;
+  outline: none;
+}
+
+.searchBox:focus {
+  border-color: #4f46e5;
+}
+
+/* ================= EXPORT BUTTONS ================= */
+
+.exportBtn {
+  background: #111;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+}
+
+.exportBtn:hover {
+  background: #333;
+}
+
+/* ================= TABLE CARD ================= */
+
+.tableCard {
+  padding: 0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+/* ================= TABLE ================= */
+
+.expensesTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.expensesTable thead {
+  background: #f3f4f6;
+}
+
+.expensesTable th,
+.expensesTable td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.expensesTable th {
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+}
+
+.expensesTable tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* ================= ROW STRIPES ================= */
+
+.rowStrip1 {
+  background: #ffffff;
+}
+
+.rowStrip2 {
+  background: #fafafa;
+}
+
+/* ================= ACTION BUTTONS ================= */
+
+.editBtn {
+  color: #4f46e5;
+  font-weight: 500;
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+.editBtn:hover {
+  text-decoration: underline;
+}
+
+.deleteBtn {
+  background: #dc2626;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.deleteBtn:hover {
+  background: #b91c1c;
+}
+
+/* ================= PAGINATION ================= */
+
+.pageBtn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: #111;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.pageBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pageBtn:not(:disabled):hover {
+  background: #333;
+}
+
+/* ================= DARK MODE ================= */
+
+body.dark .tableCard {
+  background: #1e293b;
+}
+
+body.dark .expensesTable thead {
+  background: #334155;
+}
+
+body.dark .expensesTable th,
+body.dark .expensesTable td {
+  border-color: #475569;
+  color: #e5e7eb;
+}
+
+body.dark .expensesTable tbody tr:hover {
+  background: #334155;
+}
+
+body.dark .rowStrip2 {
+  background: #1f2937;
+}
+
+body.dark .searchBox {
+  background: #1e293b;
+  color: #e5e7eb;
+  border: 1px solid #475569;
+}
+

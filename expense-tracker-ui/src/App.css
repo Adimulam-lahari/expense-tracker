@@ -1,0 +1,242 @@
+/* =========================
+   APP ROOT
+========================= */
+
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================
+   FADE ANIMATION
+========================= */
+
+.fade {
+  animation: fadeIn 0.25s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   CARDS (GLOBAL)
+========================= */
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   TABLE CARD
+========================= */
+
+.tableCard {
+  padding: 0;
+  overflow-x: auto;
+}
+
+/* =========================
+   EXPENSES TABLE
+========================= */
+
+.expensesTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.expensesTable thead {
+  position: sticky;
+  top: 0;
+  background: #f3f4f6;
+  z-index: 2;
+}
+
+.expensesTable th,
+.expensesTable td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.expensesTable th {
+  cursor: pointer;
+  font-weight: 600;
+  color: #111827;
+  user-select: none;
+}
+
+.expensesTable tbody tr {
+  transition: background 0.2s ease;
+}
+
+.expensesTable tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.editBtn,
+.deleteBtn {
+  margin-right: 10px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.editBtn {
+  background: #4f46e5;
+  color: white;
+  text-decoration: none;
+}
+
+.editBtn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.deleteBtn {
+  background: #dc2626;
+  color: white;
+  border: none;
+}
+
+.deleteBtn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   SEARCH / FILTER
+========================= */
+
+.searchBox {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  width: 100%;
+}
+
+.searchBox:focus {
+  outline: none;
+  border-color: #4f46e5;
+}
+
+/* =========================
+   PAGINATION
+========================= */
+
+.pageBtn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #111827;
+  color: white;
+  cursor: pointer;
+}
+
+.pageBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* =========================
+   EXPORT BUTTON
+========================= */
+
+.exportBtn {
+  background: #111;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.exportBtn:hover {
+  background: #333;
+}
+
+/* =========================
+   MOBILE CARD VIEW
+========================= */
+
+@media (max-width: 768px) {
+  .expensesTable {
+    display: none;
+  }
+
+  .card {
+    padding: 16px;
+  }
+}
+
+/* =========================
+   SKELETON LOADER
+========================= */
+
+@keyframes pulse {
+  0% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.5;
+  }
+}
+
+/* =========================
+   DARK MODE SUPPORT
+========================= */
+
+body.dark .card {
+  background: #1e293b;
+  color: #e5e7eb;
+}
+
+body.dark .expensesTable thead {
+  background: #334155;
+}
+
+body.dark .expensesTable tbody tr:hover {
+  background: #1f2937;
+}
+
+body.dark .searchBox {
+  background: #0f172a;
+  color: #e5e7eb;
+  border-color: #334155;
+}
+
+body.dark .pageBtn {
+  background: #1e293b;
+}
+
+body.dark .exportBtn {
+  background: #1e293b;
+}

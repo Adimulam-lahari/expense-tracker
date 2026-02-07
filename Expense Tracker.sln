@@ -1,0 +1,74 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTracker.Core", "ExpenseTracker.Core\ExpenseTracker.Core.csproj", "{0E7E6959-4076-411A-9EBD-4A5F32F180B5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTracker.Infrastructure", "ExpenseTracker.Infrastructure\ExpenseTracker.Infrastructure.csproj", "{C49FCC65-A9F5-4C72-95AD-B757B38D0452}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTracker.Console", "ExpenseTracker.Console\ExpenseTracker.Console.csproj", "{B6F5C55F-4DB3-43D6-93DA-16A64EB7D67E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTracker.WinForms", "ExpenseTracker.WinForms\ExpenseTracker.WinForms.csproj", "{404BA786-0997-4341-B727-CA8736542C4B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExpenseTracker.Api", "ExpenseTracker.Api\ExpenseTracker.Api.csproj", "{37D09933-16AC-495B-84BE-29AC5DE03E10}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "expense-tracker-ui", "expense-tracker-ui\", "{C527EB7D-406C-4058-C227-F7E5BD686B76}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_54440"
+		Debug.AspNetCompiler.PhysicalPath = "expense-tracker-ui\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_54440\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_54440"
+		Release.AspNetCompiler.PhysicalPath = "expense-tracker-ui\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_54440\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "54440"
+		SlnRelativePath = "expense-tracker-ui\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0E7E6959-4076-411A-9EBD-4A5F32F180B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E7E6959-4076-411A-9EBD-4A5F32F180B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E7E6959-4076-411A-9EBD-4A5F32F180B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E7E6959-4076-411A-9EBD-4A5F32F180B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C49FCC65-A9F5-4C72-95AD-B757B38D0452}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C49FCC65-A9F5-4C72-95AD-B757B38D0452}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C49FCC65-A9F5-4C72-95AD-B757B38D0452}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C49FCC65-A9F5-4C72-95AD-B757B38D0452}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6F5C55F-4DB3-43D6-93DA-16A64EB7D67E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6F5C55F-4DB3-43D6-93DA-16A64EB7D67E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6F5C55F-4DB3-43D6-93DA-16A64EB7D67E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6F5C55F-4DB3-43D6-93DA-16A64EB7D67E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{404BA786-0997-4341-B727-CA8736542C4B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{404BA786-0997-4341-B727-CA8736542C4B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{404BA786-0997-4341-B727-CA8736542C4B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{404BA786-0997-4341-B727-CA8736542C4B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{37D09933-16AC-495B-84BE-29AC5DE03E10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37D09933-16AC-495B-84BE-29AC5DE03E10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37D09933-16AC-495B-84BE-29AC5DE03E10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37D09933-16AC-495B-84BE-29AC5DE03E10}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C527EB7D-406C-4058-C227-F7E5BD686B76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C527EB7D-406C-4058-C227-F7E5BD686B76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C527EB7D-406C-4058-C227-F7E5BD686B76}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{C527EB7D-406C-4058-C227-F7E5BD686B76}.Release|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9D737CEB-B749-4AF7-BAC4-311AFC1F5120}
+	EndGlobalSection
+EndGlobal
