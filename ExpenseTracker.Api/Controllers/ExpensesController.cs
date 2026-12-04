@@ -1,5 +1,5 @@
-﻿
-using ExpenseTracker.Api.Models;
+﻿using ExpenseTracker.Api.Models;
+using ExpenseTracker.Api.ML;
 using ExpenseTracker.Core.Interfaces;
 using ExpenseTracker.Core.Models;
 using Microsoft.AspNetCore.Mvc;
@@ -11,10 +11,12 @@ namespace ExpenseTracker.Api.Controllers
     public class ExpensesController : ControllerBase
     {
         private readonly IExpenseRepository _repo;
+        private readonly ExpenseMLService _mlService;
 
-        public ExpensesController(IExpenseRepository repo)
+        public ExpensesController(IExpenseRepository repo, ExpenseMLService mlService)
         {
             _repo = repo;
+            _mlService = mlService;
         }
 
         // GET: api/expenses
@@ -40,6 +42,12 @@ namespace ExpenseTracker.Api.Controllers
         [HttpPost]
         public async Task<ActionResult<ExpenseDto>> Create(ExpenseDto dto)
         {
+            // 🔥 Auto-predict category if not provided
+            if (string.IsNullOrWhiteSpace(dto.Category))
+            {
+                dto.Category = _mlService.PredictCategory(dto.Title);
+            }
+
             var exp = new Expense
             {
                 Title = dto.Title,
@@ -83,7 +91,17 @@ namespace ExpenseTracker.Api.Controllers
             if (e == null) return NotFound();
 
             e.Title = dto.Title;
-            e.Category = dto.Category;
+
+            // 🔥 Auto-predict if category is empty
+            if (string.IsNullOrWhiteSpace(dto.Category))
+            {
+                e.Category = _mlService.PredictCategory(dto.Title);
+            }
+            else
+            {
+                e.Category = dto.Category;
+            }
+
             e.Amount = dto.Amount;
             e.Date = dto.Date;
             e.Notes = dto.Notes;
@@ -107,4 +125,3 @@ namespace ExpenseTracker.Api.Controllers
         }
     }
 }
-

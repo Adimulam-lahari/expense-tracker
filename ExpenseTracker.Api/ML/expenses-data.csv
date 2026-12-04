@@ -1,0 +1,51 @@
+Description,Category
+Swiggy order,Food
+Zomato dinner,Food
+Restaurant lunch,Food
+Pizza delivery,Food
+Grocery shopping,Food
+Cafe coffee,Food
+Dominos pizza,Food
+Lunch with friends,Food
+Milk and vegetables,Food
+Breakfast outside,Food
+Uber ride,Travel
+Bus ticket,Travel
+Train ticket,Travel
+Flight booking,Travel
+Petrol refill,Travel
+Cab fare,Travel
+Metro recharge,Travel
+Auto rickshaw,Travel
+Ola ride,Travel
+Parking fee,Travel
+Amazon shopping,Shopping
+Flipkart order,Shopping
+Clothes purchase,Shopping
+Shoes shopping,Shopping
+Online shopping,Shopping
+Gadget purchase,Shopping
+Electronics store,Shopping
+Myntra order,Shopping
+New handbag,Shopping
+Mobile accessories,Shopping
+Electricity bill,Bills
+Water bill,Bills
+Internet bill,Bills
+Mobile recharge,Bills
+Gas bill,Bills
+Rent payment,Bills
+Credit card bill,Bills
+House maintenance,Bills
+Insurance premium,Bills
+Subscription payment,Bills
+Movie ticket,Entertainment
+Netflix subscription,Entertainment
+Concert ticket,Entertainment
+Game purchase,Entertainment
+Theme park ticket,Entertainment
+Spotify subscription,Entertainment
+Cinema snacks,Entertainment
+OTT subscription,Entertainment
+Event booking,Entertainment
+Streaming service,Entertainment
